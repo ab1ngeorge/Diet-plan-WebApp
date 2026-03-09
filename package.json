@@ -1,0 +1,18 @@
+{
+  "name": "nutriplan",
+  "version": "1.0.0",
+  "description": "NutriPlan - Personalized Diet Plan Generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "connect-sqlite3": "^0.9.15",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-session": "^1.18.1"
+  }
+}
